@@ -13,5 +13,5 @@ Building block [here](https://github.com/gsalaman/looping_exercises/blob/main/le
 * * * * *
 ```
 
-3.  
-
+3.  Write a program that emulates rolling a 6-sided die 20 times and counts the number of 6s rolled.
+Building block to generate random numbers [here](https://github.com/gsalaman/looping_exercises/blob/main/random_number.py)
