@@ -3,6 +3,8 @@
 1.  Write a python program that takes a word as input, and counts the vowels in that word.
 Building block [here](https://github.com/gsalaman/looping_exercises/blob/main/letters.py)
 
+1.5  Write a python program that prints out the multiplication table for the numbers 1 through 9.
+
 2.  Write a python program using two nested loops that prints the following pattern:
 
 ```
